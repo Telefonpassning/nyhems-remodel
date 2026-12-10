@@ -136,6 +136,17 @@ var selectTab = (function () {
 $$('.cmp__frame').forEach(function (f) {
   var r = $('input', f);
   function set() { f.style.setProperty('--pos', r.value + '%'); }
+  function at(e) { var b = f.getBoundingClientRect(); r.value = Math.max(0, Math.min(100, (e.clientX - b.left) / b.width * 100)); set(); }
+  var down = null, drag = false;
+  f.addEventListener('pointerdown', function (e) { down = e; drag = e.pointerType === 'mouse'; if (e.pointerType === 'mouse') { at(e); e.preventDefault(); r.focus({ preventScroll: true }); } });
+  f.addEventListener('pointermove', function (e) { if (!down) return;
+    // On touch, wait for a clearly sideways move so a vertical swipe only scrolls the page
+    var dx = Math.abs(e.clientX - down.clientX), dy = Math.abs(e.clientY - down.clientY);
+    if (!drag && (dx < 8 || dx < dy)) return;
+    drag = true;
+    if (!f.hasPointerCapture(e.pointerId)) f.setPointerCapture(e.pointerId); at(e); });
+  ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(function (t) { f.addEventListener(t, function () { down = null; }); });
+  f.addEventListener('click', at);
   r.addEventListener('input', set); set();
 });
 

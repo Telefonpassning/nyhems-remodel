@@ -2,7 +2,7 @@
 <html lang="sv">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Nyhems Kemtvätt &amp; Skrädderi – kemtvätt och skrädderi i Halmstad</title>
 <meta name="description" content="Kemtvätt och skrädderi på Föreningsgatan 5 i Halmstad. Räkna ihop priset på dina plagg, lämna in i butiken eller få dem hämtade hemma. Öppet måndag–fredag 9–18.">
@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/hepta-slab.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DryCleaningOrLaundry", "name": "Nyhems Kemtvätt & Skrädderi", "telephone": "+4635102005", "email": "nyhems.kemtvatt.skradderi@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "Föreningsgatan 5", "postalCode": "302 49", "addressLocality": "Halmstad", "addressCountry": "SE"}, "geo": {"@type": "GeoCoordinates", "latitude": 56.66975, "longitude": 12.87346}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}}</script>
 </head>
@@ -60,12 +60,13 @@
       <p class="open" data-open><span class="open__dot"></span><span class="open__t">Öppet måndag–fredag 9–18</span></p>
     </div>
   </div>
+  <p class="wrap hero__hint">Välj plagg, så räknar vi ihop priset.</p>
   <div class="rail" id="rail">
     <div class="rail__bar" aria-hidden="true"></div>
     <div class="rail__scroll" tabindex="0" role="region" aria-label="Plagg att räkna pris på">
       <ul class="rail__list">
         <li class="gar" style="--n:0" data-id="skjorta" data-name="Skjorta" data-min="50" data-max="100" data-from="0" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till skjorta, 50–100 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="f" d="M64 38 38 48c-8 4-11 12-12 22l-8 68 17 3 9-55v92c16 5 56 5 72 0V86l9 55 17-3-8-68c-1-10-4-18-12-22L96 38z"/>
 <path d="M64 38c8-6 24-6 32 0l-8 23-8-10-8 10z" class="f"/><path d="M80 51v131"/><path class="s" d="M19 127l17 3M141 127l-17 3M44 171c16 5 56 5 72 0"/><path d="M92 84h17v16l-8.5 5-8.5-5z"/>
 <g class="d"><circle cx="85" cy="70" r="1.6"/><circle cx="85" cy="92" r="1.6"/><circle cx="85" cy="114" r="1.6"/><circle cx="85" cy="136" r="1.6"/><circle cx="85" cy="158" r="1.6"/></g></svg>
@@ -73,7 +74,7 @@
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en skjorta">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en skjorta">+</button></div>
         </li><li class="gar" style="--n:1" data-id="kostym" data-name="Kostym" data-min="225" data-max="350" data-from="0" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till kostym, 225–350 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="f" d="M56 164l-3 50h23l4-34 4 34h23l-3-50z"/><path class="s" d="M65 178l-1 34M95 178l1 34"/>
 <path class="f" d="M62 38 36 47c-9 4-12 13-13 25l-6 74 18 2 8-55-1 73c12 6 30 6 38-2 8 8 26 8 38 2l-1-73 8 55 18-2-6-74c-1-12-4-21-13-25L98 38z"/>
 <path d="M62 38c8-5 28-5 36 0L80 112z"/><path d="M62 38l-5 23 9 5-5 8 19 38M98 38l5 23-9 5 5 8-19 38M80 112v52"/><path class="s" d="M43 93l4-30M117 93l-4-30"/><path d="M50 131h19v6H50zM91 131h19v6H91zM98 86l14-2v4l-14 2z"/>
@@ -82,21 +83,21 @@
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en kostym">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en kostym">+</button></div>
         </li><li class="gar" style="--n:2" data-id="byxa" data-name="Kostymbyxa" data-min="125" data-max="175" data-from="0" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till kostymbyxa, 125–175 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 34V23c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path d="M48 34h64"/><path class="f" d="M53 38h54l7 168H89l-9-112-9 112H46z"/><path d="M53 49h54"/><path class="s" d="M64 58l-5 146M96 58l5 146"/><path d="M80 49v29c-5 0-8-4-8-9M55 54l9 20M105 54l-9 20"/>
 <path class="hk" d="M58 31v10M102 31v10"/><circle cx="80" cy="43.5" r="1.7"/></svg>
             <span class="tag"><span class="tag__name">Kostymbyxa</span><span class="tag__price">125–175&nbsp;kr</span></span>
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en kostymbyxa">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en kostymbyxa">+</button></div>
         </li><li class="gar" style="--n:3" data-id="klanning" data-name="Klänning" data-min="200" data-max="200" data-from="1" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till klänning, från 200 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="f" d="M62 36c2 12-1 22-3 32 3 12 5 22 3 33L34 197c24 12 68 12 92 0L98 101c-2-11 0-21 3-33-2-10-5-20-3-32-4 22-32 22-36 0z"/>
 <path d="M62 101c10 4 26 4 36 0M62 108c10 4 26 4 36 0"/><path class="s" d="M68 112 54 202M76 113l-5 93M84 113l5 93M92 112l14 90"/></svg>
             <span class="tag"><span class="tag__name">Klänning</span><span class="tag__price">från 200&nbsp;kr</span></span>
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en klänning">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en klänning">+</button></div>
         </li><li class="gar" style="--n:4" data-id="kappa" data-name="Kappa" data-min="200" data-max="200" data-from="1" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till kappa, från 200 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="f" d="M62 38 38 47c-9 4-12 13-13 25l-6 78 17 2 8-56-7 109c14 6 72 6 86 0l-7-109 8 56 17-2-6-78c-1-12-4-21-13-25L98 38z"/>
 <path d="M62 38c8-5 28-5 36 0L80 92z"/><path d="M62 38 52 66l12 4-4 8 20 14M98 38l10 28-12 4 4 8-20 14M80 92v115"/><path d="M43 116h74M43 127h74"/><path d="M74 113h12v17H74z"/><path class="s" d="M50 150l-3 22M110 150l3 22M38 199c14 6 70 6 84 0"/>
 <g class="d"><circle cx="72" cy="102" r="1.8"/><circle cx="88" cy="102" r="1.8"/><circle cx="72" cy="142" r="1.8"/><circle cx="88" cy="142" r="1.8"/><circle cx="72" cy="162" r="1.8"/><circle cx="88" cy="162" r="1.8"/></g></svg>
@@ -104,7 +105,7 @@
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en kappa">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en kappa">+</button></div>
         </li><li class="gar" style="--n:5" data-id="dunjacka" data-name="Dunjacka" data-min="225" data-max="225" data-from="1" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till dunjacka, från 225 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="f" d="M60 41c-17 2-31 10-35 25-6 25-9 51-10 77 6 6 16 6 22 2l7-46c-2 24-2 47-1 69 17 6 57 6 74 0 1-22 1-45-1-69l7 46c6 4 16 4 22-2-1-26-4-52-10-77-4-15-18-23-35-25z"/>
 <path class="f" d="M60 42c-1-11 5-16 20-16s21 5 20 16c-6 8-34 8-40 0z"/><path d="M80 48v124"/><path d="M42 74c14 6 62 6 76 0M43 98c16 6 58 6 74 0M42 123c16 6 60 6 76 0M42 148c16 6 60 6 76 0M22 82c5 4 13 5 19 4M19 104c5 4 13 5 20 4M17 125c5 4 13 5 20 4M138 82c-5 4-13 5-19 4M141 104c-5 4-13 5-20 4M143 125c-5 4-13 5-20 4"/>
 <path class="s" d="M62 36c8 4 28 4 36 0"/><path d="M52 129l8 14M108 129l-8 14"/></svg>
@@ -112,7 +113,7 @@
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en dunjacka">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en dunjacka">+</button></div>
         </li><li class="gar" style="--n:6" data-id="brudklanning" data-name="Brudklänning" data-min="500" data-max="500" data-from="1" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till brudklänning, från 500 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="hk" d="M80 31v-8c0-4 7-5 7-11a7 7 0 0 0-14 0"/><path class="hk2" d="M61 34l2 25M99 34l-2 25"/><path class="f" d="M63 59c6-8 13-6 17 0 4-6 11-8 17 0 2 17 0 31-2 43 14 34 34 66 53 98-8 4-13 1-18 6-6-3-11 2-17 4-6-3-11 2-17 2-6-3-11-3-16 0-5-3-10-3-16 0-6 0-11-5-17-2-6-2-11-7-17-4-5-5-10-2-18-6 19-32 39-64 53-98-2-12-4-26-2-43z"/>
 <path d="M65 102c9 4 21 4 30 0"/><path class="s" d="M72 106c-8 34-22 66-36 96M80 107v104M88 106c8 34 22 66 36 96"/><path class="s" d="M24 190c16 10 36 14 56 14s40-4 56-14"/>
 <g class="d"><circle cx="71" cy="72" r="1.2"/><circle cx="80" cy="76" r="1.2"/><circle cx="89" cy="72" r="1.2"/><circle cx="75" cy="86" r="1.2"/><circle cx="85" cy="86" r="1.2"/><circle cx="64" cy="136" r="1.2"/><circle cx="96" cy="136" r="1.2"/><circle cx="54" cy="166" r="1.2"/><circle cx="106" cy="166" r="1.2"/><circle cx="72" cy="160" r="1.2"/><circle cx="88" cy="160" r="1.2"/></g></svg>
@@ -120,13 +121,13 @@
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en brudklänning">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en brudklänning">+</button></div>
         </li><li class="gar" style="--n:7" data-id="tacke" data-name="Täcke" data-min="200" data-max="200" data-from="0" data-unit="">
-          <button type="button" class="gar__add" aria-label="Lägg till täcke, 200 kr">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="f" d="M26-4h108v154c0 9-4 12-12 13-28 3-56 3-84 0-8-1-12-4-12-13z"/><path class="s" d="M53-4v167M80-4v169M107-4v167M26 28c36 5 72 5 108 0M26 62c36 5 72 5 108 0M26 96c36 5 72 5 108 0M26 130c36 5 72 5 108 0"/><path d="M31-4v150c0 8 3 11 9 12"/></svg>
             <span class="tag"><span class="tag__name">Täcke</span><span class="tag__price">200&nbsp;kr</span></span>
           </button>
           <div class="step" hidden><button type="button" class="step__b" data-d="-1" aria-label="Ta bort en täcke">−</button><span class="step__n">0</span><button type="button" class="step__b" data-d="1" aria-label="Lägg till en täcke">+</button></div>
         </li><li class="gar" style="--n:8" data-id="matta" data-name="Matta" data-min="199" data-max="199" data-from="0" data-unit="m²">
-          <button type="button" class="gar__add" aria-label="Lägg till matta, 199 kr/m²">
+          <button type="button" class="gar__add"><span class="vh">Lägg till </span>
             <svg class="gar__art" viewBox="10 -5 140 218" aria-hidden="true"><path class="f" d="M34-4h92v190H34z"/><path d="M42-4v182h76V-4M49-4v175h62V-4"/><path class="s" d="M45.5-4v178.5h69V-4"/><path d="M80 40l23 46-23 46-23-46zM80 58l14 28-14 28-14-28zM80 74l6 12-6 12-6-12z"/><path d="M49 12l14 14-14 14M111 12 97 26l14 14M49 130l14 14-14 14M111 130l-14 14 14 14"/>
 <path class="hk2" d="M36 186v12M42 186v12M48 186v12M54 186v12M60 186v12M66 186v12M72 186v12M78 186v12M84 186v12M90 186v12M96 186v12M102 186v12M108 186v12M114 186v12M120 186v12M124.5 186v12"/></svg>
             <span class="tag"><span class="tag__name">Matta</span><span class="tag__price">199&nbsp;kr/m²</span></span>
@@ -137,7 +138,6 @@
     </div>
   </div>
   <div class="wrap hero__foot">
-    <p>Klicka på plaggen du vill lämna in, så räknar vi ihop priset.</p>
     <a href="#priser">Hela prislistan</a>
   </div>
 </section>
@@ -151,8 +151,8 @@
     <div class="ba__row">
       <figure class="cmp" style="--ar:1040/919">
         <div class="cmp__frame">
-          <img src="assets/fore-efter/parkas-efter.jpg" alt="Samma dunfoder rent efter tvätt" width="1040" height="919" loading="lazy">
-          <img class="cmp__before" src="assets/fore-efter/parkas-fore.jpg" alt="Orange dunfoder med stor mörk smutsfläck" width="1040" height="919" loading="lazy">
+          <img src="assets/fore-efter/parkas-efter.webp" srcset="assets/fore-efter/parkas-efter-640.webp 640w, assets/fore-efter/parkas-efter.webp 1040w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Samma dunfoder rent efter tvätt" width="1040" height="919" loading="lazy">
+          <img class="cmp__before" src="assets/fore-efter/parkas-fore.webp" srcset="assets/fore-efter/parkas-fore-640.webp 640w, assets/fore-efter/parkas-fore.webp 1040w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Orange dunfoder med stor mörk smutsfläck" width="1040" height="919" loading="lazy">
           <span class="cmp__tag cmp__tag--b">Före</span><span class="cmp__tag cmp__tag--a">Efter</span>
           <span class="cmp__handle"></span>
           <input type="range" min="0" max="100" value="50" aria-label="Jämför före och efter: Dunparkas.">
@@ -161,8 +161,8 @@
       </figure>
       <figure class="cmp" style="--ar:760/932">
         <div class="cmp__frame">
-          <img src="assets/fore-efter/skinnrock-efter.jpg" alt="Samma skinnjacka med nytt mörkbrunt foder" width="760" height="1033" loading="lazy">
-          <img class="cmp__before" src="assets/fore-efter/skinnrock-fore.jpg" alt="Skinnjacka med slitet och trasigt beige foder" width="760" height="1033" loading="lazy">
+          <img src="assets/fore-efter/skinnrock-efter.webp" srcset="assets/fore-efter/skinnrock-efter-640.webp 640w, assets/fore-efter/skinnrock-efter.webp 760w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Samma skinnjacka med nytt mörkbrunt foder" width="760" height="1033" loading="lazy">
+          <img class="cmp__before" src="assets/fore-efter/skinnrock-fore.webp" srcset="assets/fore-efter/skinnrock-fore-640.webp 640w, assets/fore-efter/skinnrock-fore.webp 760w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Skinnjacka med slitet och trasigt beige foder" width="760" height="1033" loading="lazy">
           <span class="cmp__tag cmp__tag--b">Före</span><span class="cmp__tag cmp__tag--a">Efter</span>
           <span class="cmp__handle"></span>
           <input type="range" min="0" max="100" value="50" aria-label="Jämför före och efter: Skinnjacka.">
@@ -171,8 +171,8 @@
       </figure>
       <figure class="cmp" style="--ar:760/932">
         <div class="cmp__frame">
-          <img src="assets/fore-efter/parkficka-efter.jpg" alt="Samma ficka ren efter tvätt" width="760" height="932" loading="lazy">
-          <img class="cmp__before" src="assets/fore-efter/parkficka-fore.jpg" alt="Röd jackficka med ingrodd smuts" width="760" height="932" loading="lazy">
+          <img src="assets/fore-efter/parkficka-efter.webp" srcset="assets/fore-efter/parkficka-efter-640.webp 640w, assets/fore-efter/parkficka-efter.webp 760w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Samma ficka ren efter tvätt" width="760" height="932" loading="lazy">
+          <img class="cmp__before" src="assets/fore-efter/parkficka-fore.webp" srcset="assets/fore-efter/parkficka-fore-640.webp 640w, assets/fore-efter/parkficka-fore.webp 760w" sizes="(max-width: 560px) 94vw, (max-width: 860px) 60vw, 520px" alt="Röd jackficka med ingrodd smuts" width="760" height="932" loading="lazy">
           <span class="cmp__tag cmp__tag--b">Före</span><span class="cmp__tag cmp__tag--a">Efter</span>
           <span class="cmp__handle"></span>
           <input type="range" min="0" max="100" value="50" aria-label="Jämför före och efter: Vinterparkas.">
@@ -197,15 +197,15 @@
     <div class="prices__main">
       <div role="tabpanel" id="p-klader" aria-labelledby="t-klader" class="panel">
         <ul class="rows"><li class="row" data-id="blus" data-name="Blus" data-min="75" data-max="100" data-from="0" data-unit=""><span class="row__name">Blus</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">75–100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort blus" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till blus">+</button></span></li><li class="row" data-id="skjorta" data-name="Skjorta" data-min="50" data-max="100" data-from="0" data-unit=""><span class="row__name">Skjorta</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">50–100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort skjorta" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till skjorta">+</button></span></li><li class="row" data-id="troja" data-name="Tröja" data-min="100" data-max="100" data-from="0" data-unit=""><span class="row__name">Tröja</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort tröja" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till tröja">+</button></span></li><li class="row" data-id="jeans" data-name="Jeans" data-min="100" data-max="100" data-from="0" data-unit=""><span class="row__name">Jeans</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort jeans" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till jeans">+</button></span></li><li class="row" data-id="kjol" data-name="Kjol" data-min="100" data-max="100" data-from="0" data-unit=""><span class="row__name">Kjol</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort kjol" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till kjol">+</button></span></li><li class="row" data-id="byxa" data-name="Kostymbyxa" data-min="125" data-max="175" data-from="0" data-unit=""><span class="row__name">Kostymbyxa</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">125–175&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort kostymbyxa" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till kostymbyxa">+</button></span></li><li class="row" data-id="kavaj" data-name="Kavaj" data-min="150" data-max="200" data-from="0" data-unit=""><span class="row__name">Kavaj</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">150–200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort kavaj" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till kavaj">+</button></span></li><li class="row" data-id="kostym" data-name="Kostym" data-min="225" data-max="350" data-from="0" data-unit=""><span class="row__name">Kostym</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">225–350&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort kostym" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till kostym">+</button></span></li><li class="row" data-id="klanning" data-name="Klänning" data-min="200" data-max="200" data-from="1" data-unit=""><span class="row__name">Klänning</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort klänning" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till klänning">+</button></span></li><li class="row" data-id="jacka" data-name="Jacka" data-min="200" data-max="200" data-from="1" data-unit=""><span class="row__name">Jacka</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort jacka" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till jacka">+</button></span></li><li class="row" data-id="rock" data-name="Rock" data-min="200" data-max="200" data-from="1" data-unit=""><span class="row__name">Rock</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort rock" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till rock">+</button></span></li><li class="row" data-id="kappa" data-name="Kappa" data-min="200" data-max="200" data-from="1" data-unit=""><span class="row__name">Kappa</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort kappa" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till kappa">+</button></span></li><li class="row" data-id="dunjacka" data-name="Dunjacka" data-min="225" data-max="225" data-from="1" data-unit=""><span class="row__name">Dunjacka</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 225&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort dunjacka" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till dunjacka">+</button></span></li><li class="row" data-id="brudklanning" data-name="Brudklänning" data-min="500" data-max="500" data-from="1" data-unit=""><span class="row__name">Brudklänning</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 500&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort brudklänning" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till brudklänning">+</button></span></li></ul>
-        <img src="assets/img/dunjacka.jpg" alt="Nytvättad svart dunjacka på galge framför kemtvättmaskinen" width="720" height="960" loading="lazy">
+        <img src="assets/img/dunjacka.webp" srcset="assets/img/dunjacka-640.webp 640w, assets/img/dunjacka.webp 720w" sizes="(max-width: 860px) 94vw, 640px" alt="Nytvättad svart dunjacka på galge framför kemtvättmaskinen" width="720" height="960" loading="lazy">
       </div>
       <div role="tabpanel" id="p-hem" aria-labelledby="t-hem" class="panel" hidden>
         <ul class="rows"><li class="row" data-id="duk" data-name="Duk" data-min="50" data-max="100" data-from="0" data-unit=""><span class="row__name">Duk</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">50–100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort duk" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till duk">+</button></span></li><li class="row" data-id="gardiner" data-name="Gardiner" data-min="150" data-max="150" data-from="1" data-unit=""><span class="row__name">Gardiner</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 150&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort gardiner" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till gardiner">+</button></span></li><li class="row" data-id="matta" data-name="Matta" data-min="199" data-max="199" data-from="0" data-unit="m²"><span class="row__name">Matta</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">199&nbsp;kr/m²</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort matta" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till matta">+</button></span></li><li class="row" data-id="tacke" data-name="Täcke" data-min="200" data-max="200" data-from="0" data-unit=""><span class="row__name">Täcke</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort täcke" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till täcke">+</button></span></li><li class="row" data-id="duntacke" data-name="Dun- och specialtäcke" data-min="300" data-max="300" data-from="0" data-unit=""><span class="row__name">Dun- och specialtäcke</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">300&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort dun- och specialtäcke" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till dun- och specialtäcke">+</button></span></li><li class="row" data-id="madrass" data-name="Madrass, 80 × 200 eller 90 × 200 cm" data-min="200" data-max="200" data-from="0" data-unit=""><span class="row__name">Madrass, 80 × 200 eller 90 × 200 cm</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort madrass, 80 × 200 eller 90 × 200 cm" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till madrass, 80 × 200 eller 90 × 200 cm">+</button></span></li><li class="row" data-id="baddmadrass" data-name="Bäddmadrass" data-min="250" data-max="250" data-from="1" data-unit=""><span class="row__name">Bäddmadrass</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 250&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort bäddmadrass" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till bäddmadrass">+</button></span></li><li class="row" data-id="soffa" data-name="Soffa, tvättas hemma hos dig" data-min="1000" data-max="1000" data-from="1" data-unit=""><span class="row__name">Soffa, tvättas hemma hos dig</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 1&nbsp;000&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort soffa, tvättas hemma hos dig" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till soffa, tvättas hemma hos dig">+</button></span></li></ul>
-        <img src="assets/img/soffa.jpg" alt="Grå hörnsoffa hemma hos en kund" width="1400" height="1050" loading="lazy">
+        <img src="assets/img/soffa.webp" srcset="assets/img/soffa-640.webp 640w, assets/img/soffa.webp 1400w" sizes="(max-width: 860px) 94vw, 640px" alt="Grå hörnsoffa hemma hos en kund" width="1400" height="1050" loading="lazy">
       </div>
       <div role="tabpanel" id="p-skr" aria-labelledby="t-skr" class="panel" hidden>
         <ul class="rows"><li class="row" data-id="upp-jeans" data-name="Lägga upp jeans" data-min="150" data-max="150" data-from="1" data-unit=""><span class="row__name">Lägga upp jeans</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 150&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lägga upp jeans" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lägga upp jeans">+</button></span></li><li class="row" data-id="upp-kostym" data-name="Lägga upp kostymbyxa" data-min="175" data-max="175" data-from="1" data-unit=""><span class="row__name">Lägga upp kostymbyxa</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 175&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lägga upp kostymbyxa" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lägga upp kostymbyxa">+</button></span></li><li class="row" data-id="upp-arm-jacka" data-name="Lägga upp ärm på jacka" data-min="150" data-max="150" data-from="1" data-unit=""><span class="row__name">Lägga upp ärm på jacka</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 150&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lägga upp ärm på jacka" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lägga upp ärm på jacka">+</button></span></li><li class="row" data-id="upp-arm-kavaj" data-name="Lägga upp ärm på kavaj" data-min="500" data-max="500" data-from="0" data-unit=""><span class="row__name">Lägga upp ärm på kavaj</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">500&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lägga upp ärm på kavaj" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lägga upp ärm på kavaj">+</button></span></li><li class="row" data-id="upp-kappa" data-name="Lägga upp jacka eller kappa" data-min="100" data-max="200" data-from="0" data-unit=""><span class="row__name">Lägga upp jacka eller kappa</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">100–200&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lägga upp jacka eller kappa" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lägga upp jacka eller kappa">+</button></span></li><li class="row" data-id="in-jeans" data-name="Sy in jeans" data-min="150" data-max="150" data-from="0" data-unit=""><span class="row__name">Sy in jeans</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">150&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort sy in jeans" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till sy in jeans">+</button></span></li><li class="row" data-id="in-kostym" data-name="Sy in kostymbyxa" data-min="250" data-max="250" data-from="0" data-unit=""><span class="row__name">Sy in kostymbyxa</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">250&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort sy in kostymbyxa" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till sy in kostymbyxa">+</button></span></li><li class="row" data-id="zip-byxa" data-name="Byta dragkedja i byxa eller kjol" data-min="175" data-max="175" data-from="0" data-unit=""><span class="row__name">Byta dragkedja i byxa eller kjol</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">175&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort byta dragkedja i byxa eller kjol" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till byta dragkedja i byxa eller kjol">+</button></span></li><li class="row" data-id="zip-jacka" data-name="Byta dragkedja i jacka" data-min="400" data-max="400" data-from="1" data-unit=""><span class="row__name">Byta dragkedja i jacka</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 400&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort byta dragkedja i jacka" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till byta dragkedja i jacka">+</button></span></li><li class="row" data-id="lopare-jacka" data-name="Byta löpare eller dragtapp på jacka" data-min="50" data-max="50" data-from="0" data-unit=""><span class="row__name">Byta löpare eller dragtapp på jacka</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">50&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort byta löpare eller dragtapp på jacka" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till byta löpare eller dragtapp på jacka">+</button></span></li><li class="row" data-id="lopare" data-name="Byta löpare eller dragtapp, övrigt" data-min="100" data-max="100" data-from="0" data-unit=""><span class="row__name">Byta löpare eller dragtapp, övrigt</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort byta löpare eller dragtapp, övrigt" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till byta löpare eller dragtapp, övrigt">+</button></span></li><li class="row" data-id="lagning" data-name="Lagning av kläder" data-min="100" data-max="100" data-from="1" data-unit=""><span class="row__name">Lagning av kläder</span><span class="row__dots" aria-hidden="true"></span><span class="row__price">från 100&nbsp;kr</span><span class="row__act"><button type="button" class="row__m" data-d="-1" aria-label="Ta bort lagning av kläder" hidden>−</button><span class="row__n" hidden>0</span><button type="button" class="row__p" data-d="1" aria-label="Lägg till lagning av kläder">+</button></span></li></ul>
-        <img src="assets/img/overall.jpg" alt="Vinröd overall med påsydda tygmärken" width="720" height="960" loading="lazy">
+        <img src="assets/img/overall.webp" srcset="assets/img/overall-640.webp 640w, assets/img/overall.webp 720w" sizes="(max-width: 860px) 94vw, 640px" alt="Vinröd overall med påsydda tygmärken" width="720" height="960" loading="lazy">
       </div>
       <p class="prices__note">Skinn och päls tar vi också emot. Ring <span class="nw">035-10 20 05</span> så får du ett pris.</p>
     </div>
@@ -224,14 +224,14 @@
       </blockquote>
       <a class="btn btn--line" href="#priser" data-tab="t-skr">Se priser för skrädderi</a>
     </div>
-    <div class="tailor__img"><img src="assets/img/symaskin.jpg" alt="Symaskin med trådrullar och en blå klänning på provdocka i skrädderiet" width="528" height="960" loading="lazy"></div>
+    <div class="tailor__img"><img src="assets/img/symaskin.webp" alt="Symaskin med trådrullar och en blå klänning på provdocka i skrädderiet" width="528" height="960" loading="lazy"></div>
   </div>
 </section>
 
 <section class="pick" id="hamtning">
   <div class="wrap">
     <div class="pick__in">
-      <div class="pick__img"><img src="assets/img/maskin-man.jpg" alt="En jacka läggs in i kemtvättmaskinen i butiken" width="1080" height="1421" loading="lazy"></div>
+      <div class="pick__img"><img src="assets/img/maskin-man.webp" srcset="assets/img/maskin-man-640.webp 640w, assets/img/maskin-man.webp 1080w" sizes="(max-width: 860px) 94vw, 640px" alt="En jacka läggs in i kemtvättmaskinen i butiken" width="1080" height="1421" loading="lazy"></div>
       <div class="pick__text">
         <h2>Hinner du inte förbi? Vi hämtar.</h2>
         <ol class="steps">
@@ -264,8 +264,8 @@
 <section class="about" id="om-oss">
   <div class="wrap about__in">
     <div class="about__media">
-      <div class="about__photo"><img src="assets/img/butik.jpg" alt="Butikens entré på Föreningsgatan 5 med Nyhems skylt i fönstren" width="1400" height="1460" loading="lazy"></div>
-      <div class="about__inset"><img src="assets/img/maskin.jpg" alt="Panelen på kemtvättmaskinen, en Union L-720-E" width="1080" height="608" loading="lazy"></div>
+      <div class="about__photo"><img src="assets/img/butik.webp" srcset="assets/img/butik-640.webp 640w, assets/img/butik.webp 1400w" sizes="(max-width: 860px) 94vw, 640px" alt="Butikens entré på Föreningsgatan 5 med Nyhems skylt i fönstren" width="1400" height="1460" loading="lazy"></div>
+      <div class="about__inset"><img src="assets/img/maskin.webp" srcset="assets/img/maskin-640.webp 640w, assets/img/maskin.webp 1080w" sizes="(max-width: 860px) 94vw, 640px" alt="Panelen på kemtvättmaskinen, en Union L-720-E" width="1080" height="608" loading="lazy"></div>
     </div>
     <div class="about__text">
       <h2>Butiken på Nyhem</h2>
@@ -300,7 +300,7 @@
       <h3>Skriv till oss</h3>
       <div class="form__two">
         <div class="fld"><label for="f-name">Namn</label><input id="f-name" name="namn" autocomplete="name" required></div>
-        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="telefon" type="tel" autocomplete="tel" required></div>
+        <div class="fld"><label for="f-phone">Telefon</label><input id="f-phone" name="telefon" type="tel" inputmode="tel" autocomplete="tel" required></div>
       </div>
       <fieldset class="seg"><legend>Hur vill du lämna in?</legend>
         <label><input type="radio" name="satt" value="Lämnar i butiken" checked><span>Lämnar i butiken</span></label>
@@ -328,11 +328,11 @@
 
 <aside class="slip" aria-label="Din uträkning" hidden>
   <div class="slip__txt"><p class="slip__items"></p><p class="slip__sum" aria-live="polite"></p></div>
-  <button type="button" class="slip__clear">Töm</button>
+  <button type="button" class="slip__clear" aria-label="Töm uträkningen"><span>Töm</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button>
   <a class="btn btn--red slip__go" href="#kontakt">Fråga om det här</a>
 </aside>
 <div class="callbar"><a class="btn btn--red" href="tel:+4635102005">Ring butiken</a><a class="btn btn--line" href="#priser">Se priser</a></div>
 
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
